@@ -109,9 +109,9 @@ const jsonLd = {
   name: "Ayush Pawshe",
   url: BASE_URL,
   image: `${BASE_URL}/avatar.png`,
-  jobTitle: "AI ML Engineer",
+  jobTitle: "AI/ML Engineer & Software Engineer",
   description:
-    "AI/ML Engineer & Backend Developer specialising in Python, FastAPI, Next.js, LLMs, and RAG systems.",
+    "AI/ML Engineer and Software Engineer building AI applications, RAG systems, AI agents, and backend APIs with Python, FastAPI, and modern AI technologies.",
   email: "ayushpawshedev@gmail.com",
   sameAs: [
     "https://linkedin.com/in/ayushpawshe",

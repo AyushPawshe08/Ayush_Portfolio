@@ -29,7 +29,9 @@ export default function Hero() {
       <p className="mt-6 text-[15px] text-slate-500 dark:text-slate-400">
         Hey, I&apos;m
       </p>
-      <h1 className="mt-1 text-[32px] sm:text-[40px] font-bold tracking-tight text-slate-900 dark:text-white">Ayush Pawshe</h1>
+      <h1 className="mt-1 text-[32px] sm:text-[40px] font-bold tracking-tight text-slate-900 dark:text-white">
+        Ayush Pawshe — AI/ML Engineer & Software Engineer
+      </h1>
 
       <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-[14px] text-slate-600 dark:text-slate-300">
         <span>AI/ML Engineer</span>
