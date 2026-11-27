@@ -17,14 +17,14 @@ export const metadata = {
   metadataBase: new URL(BASE_URL),
 
   // ── Tab title ──────────────────────────────────────────────────────────────
-  title: {
-    default: "Ayush Pawshe - AI ML Engineer",
-    template: "%s | Ayush Pawshe",
-  },
+title: {
+  default: "Ayush Pawshe - AI/ML Engineer & Software Engineer",
+  template: "%s | Ayush Pawshe",
+},
 
-  // ── Core description ───────────────────────────────────────────────────────
-  description:
-    "Ayush Pawshe — AI/ML Engineer & Backend Developer. Building intelligent, reliable systems with Python, FastAPI, Next.js, and cutting-edge AI/ML technologies.",
+// ── Core description ───────────────────────────────────────────────────────
+description:
+  "Ayush Pawshe — AI/ML Engineer & Software Engineer. Building AI applications, RAG systems, AI agents, and backend APIs with Python, FastAPI, and modern AI technologies.",
 
   // ── Keywords ───────────────────────────────────────────────────────────────
   keywords: [
@@ -97,9 +97,9 @@ export const metadata = {
   },
 
   // ── Verification placeholders (add your tokens when ready) ─────────────────
-  // verification: {
-  //   google: "YOUR_GOOGLE_SITE_VERIFICATION_TOKEN",
-  // },
+  verification: {
+    google: "2_WOKb23ijb0xR1T01rMGdSkZK2SJ4TjPgwK_heyP3k",
+  },
 };
 
 // ── JSON-LD Structured Data ─────────────────────────────────────────────────
