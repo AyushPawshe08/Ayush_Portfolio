@@ -30,7 +30,7 @@ export default function Hero() {
         Hey, I&apos;m
       </p>
       <h1 className="mt-1 text-[32px] sm:text-[40px] font-bold tracking-tight text-slate-900 dark:text-white">
-        Ayush Pawshe — AI/ML Engineer & Software Engineer
+        Ayush Pawshe
       </h1>
 
       <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-[14px] text-slate-600 dark:text-slate-300">

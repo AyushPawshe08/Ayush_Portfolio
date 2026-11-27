@@ -9,6 +9,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Projects", href: "/projects" },
+  { label: "Blogs", href: "/blogs" },
   // { label: "Certifications", href: "/#certifications" },
   { label: "Resume", href: "/resume" },
 ];
@@ -51,7 +52,8 @@ export default function Header() {
           {navLinks.map((link) => {
             const isActive =
               pathname === link.href ||
-              (link.href === "/projects" && pathname.startsWith("/projects/"));
+              (link.href === "/projects" && pathname.startsWith("/projects/")) ||
+              (link.href === "/blogs" && pathname.startsWith("/blogs/"));
             return (
               <Link
                 key={link.href}

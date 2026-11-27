@@ -19,6 +19,18 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
+      url: `${BASE_URL}/blogs`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/blogs/what-really-happens-when-you-type-google-com`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${BASE_URL}/resume`,
       lastModified: currentDate,
       changeFrequency: "monthly",

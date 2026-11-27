@@ -37,7 +37,7 @@ export default function SiteFooter() {
             <p className="text-[13px] font-semibold tracking-[0.12em] text-slate-400 dark:text-slate-500">
               CONNECT
             </p>
-            <div className="mt-4 grid grid-cols-4 gap-2 sm:w-fit">
+            <div className="mt-4 grid grid-cols-5 gap-2 sm:w-fit">
               {socials.map(({ label, href, icon: Icon }) => (
                 <a
                   key={label}
